@@ -1,4 +1,4 @@
-# CPE311-ESTORCO
+# CPE311: Computational Thinking with Python- ESTORCO
 
 <a id="readme-top"></a>
 
