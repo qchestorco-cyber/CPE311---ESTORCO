@@ -5,7 +5,7 @@
 <div align="center">
   <!-- Repository Badges -->
   <img src="https://img.shields.io/badge/Course-CPE%20010-blue?style=flat-square" alt="Course Name">
-  <img src="https://img.shields.io/badge/Term-CPE21S2-orange?style=flat-square" alt="Term">
+  <img src="https://img.shields.io/badge/Term-CPE22S3-orange?style=flat-square" alt="Term">
   <img src="https://img.shields.io/badge/Status-Active-success?style=flat-square" alt="Status">
   <br />
   <br />
